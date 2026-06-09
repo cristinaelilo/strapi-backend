@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "proyectos",
+  "info": {
+    "singularName": "proyecto",
+    "pluralName": "proyectos",
+    "displayName": "Proyecto"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    },
+    "demo": {
+      "type": "string"
+    },
+    "descripcion_breve": {
+      "type": "text"
+    },
+    "tecnologias": {
+      "type": "json"
+    },
+    "emoji": {
+      "type": "string"
+    },
+    "gradient": {
+      "type": "string"
+    },
+    "repositorio": {
+      "type": "string"
+    },
+    "tipo": {
+      "type": "enumeration",
+      "enum": [
+        "académico",
+        "personal"
+      ]
+    },
+    "destacado": {
+      "type": "boolean"
+    },
+    "programadoras": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::programadora.programadora"
+    }
+  }
+}
